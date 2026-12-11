@@ -11,7 +11,7 @@ Sistem, belirlenen park alanlarını (ROI - Region of Interest) analiz etmek iç
 1. **Gri Tonlama & CLAHE:** Karanlık gölgelerdeki detayları ortaya çıkarmak için Adaptif Histogram Eşitleme (CLAHE) uygulanır.
 2. **Gürültü Filtreleme:** Gaussian Blur ile ufak pürüzler giderilir.
 3. **Yönlü Kenar Tespiti (Sobel X):** Bina gölgelerinin yarattığı yatay çizgileri (yanılgıları) azaltmak ve sadece araçların dikey hatlarını bulmak için X ekseninde Sobel filtresi kullanılır.
-4. **Morfolojik İşlemler & Eşikleme:** Bulunan kenarlar genişletilir (dilate) ve ROI içerisindeki beyaz piksel yoğunluğu hesaplanır. Yapılan Ar-Ge testleri sonucunda optimum doluluk eşik değeri **%12** olarak belirlenmiştir.
+4. Morfolojik İşlemler & Eşikleme: Bulunan kenarlar genişletilir (dilate) ve ROI içerisindeki beyaz piksel yoğunluğu hesaplanır. 42 fotoğraflık geliştirme setinde yapılan denemeler sonucunda doluluk eşik değeri %12 olarak belirlenmiştir.
 ## Kurulum
 Projeyi bilgisayarınızda çalıştırmak için gerekli kütüphaneleri `requirements.txt` üzerinden kurabilirsiniz:
 
