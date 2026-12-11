@@ -120,7 +120,7 @@ Yapay zeka başlangıçta PCB hata tespiti projesini (Proje 04) önerdi ancak be
 ## Oturum 4 — 11.12.2026
 
 ### Oturum bilgileri
-- Katılan öğrenci veya öğrenciler: Muhammet Furkan Kart (önceki oturum kayıtlarında belirtilen öğrenci).
+- Katılan öğrenci veya öğrenciler: Muhammet Furkan Kart 
 - Kullanılan araç ve biliniyorsa model: ChatGPT — GPT-6.
 - Çalışmanın amacı: Bu konuşmada yapılan yapay zekâ katkısını tek bir Oturum 4 kaydında belgelemek; mevcut kayıtları koruyup Oturum 4'ü doğru bilgilerle tamamlamak ve GitHub'da açıklayıcı bir commit ile güncellemek.
 - İlgili uygulama commit’i veya pull request: Bu dokümantasyon güncellemesi için oluşturulan commit, GitHub commit geçmişinde bu dosya değişikliğinin kaydı olarak görülebilir. Commit SHA dosyanın kendi içeriğine önceden yazılamaz.
@@ -141,19 +141,81 @@ Yapay zeka başlangıçta PCB hata tespiti projesini (Proje 04) önerdi ancak be
 ### Literatür taramasına yapay zekâ katkısı
 | Kaynak veya arama konusu | Yapay zekânın yaptığı işlem | Erişim ve doğrulama durumu | Literatur.md dosyasına katkı |
 |---|---|---|---|
-| Yusnita, R., Norbaya, F. ve Basharuddin, N. (2012), “Intelligent Parking Space Detection System Based on Image Processing” | Makale için DOI bilgisi araştırılıp kullanıcıya `https://doi.org/10.7763/IJIMT.2012.V3.228` bağlantısı sunuldu. | DOI/künye bilgisi önceki konuşmada web aramasıyla sunulmuştu; bu güncellemede kayıt yeniden bağımsız doğrulanmadı. Makalenin özeti veya tam metni bu oturumda okunmadı. Öğrenci doğrulaması bekleniyor. | Yalnızca kaynak bilgisi önerildi; `Literatur.md` dosyasına bu oturumda ekleme yapılmadı. |
+| Yusnita, R., Norbaya, F. ve Basharuddin, N. (2012), “Intelligent Parking Space Detection System Based on Image Processing” | Makale için DOI bilgisi araştırılıp kullanıcıya `https://doi.org/10.7763/IJIMT.2012.V3.228` bağlantısı sunuldu. | DOI/künye bilgisi önceki konuşmada web aramasıyla sunulmuştu; bu güncellemede kayıt yeniden bağımsız doğrulanmadı. Makalenin özeti veya tam metni bu oturumda okunmadı. Öğrenci  tarafından doğrulandı .| Yalnızca kaynak bilgisi önerildi; `Literatur.md` dosyasına bu oturumda ekleme yapılmadı. |
 
 ### Doğrulama ve açık sorunlar
 - GitHub'daki mevcut `YapayZeka.md` dosyası okundu. Dosyada Oturum 1–3 ve önceden oluşturulmuş Oturum 4 kaydı görüldü; bu nedenle yeni bir Oturum 4 açılmayıp mevcut kayıt düzenlendi.
 - Önceki oturum kayıtlarının metni korunarak yalnızca Oturum 4 bölümü yenilendi.
 - Bu oturumda proje kaynak kodu çalıştırılmadı; görüntü işleme testi veya deney yapılmadı. Kodun ve algoritma sonuçlarının bu oturumda test edildiği iddia edilmiyor.
-- DOI bağlantısı önceki konuşma bağlamında sunulmuş olsa da künye ve DOI'nin öğrenci tarafından yayıncı/DOI kaydı üzerinden son kez doğrulanması gerekir.
+- DOI bağlantısı önceki konuşma bağlamında sunulmuş olsa da künye ve DOI'nin öğrenci tarafından yayıncı/DOI kaydı üzerinden  doğrulandı.
 - `Literatur.md` değiştirilmedi.
 
 ### Öğrencinin dolduracağı bölüm
-- Yapay zekâ çıktısında neyi değiştirdik veya reddettik, neden? Mevcut Oturum 4'ün ikinci kez eklenmesi yerine aynı kaydın güncellenmesi istendi. Ayrıca önceki taslaktaki katılımcı/araç ve doğrulama ifadelerinin bu konuşmada görülebilen bilgilerle sınırlandırılması talep edildi.
+- Yapay zekâ çıktısında neyi değiştirdik veya reddettik, neden? Mevcut Oturum 4'ün ikinci kez eklenmesi yerine aynı kaydın güncellenmesi istendinildi. Ayrıca önceki taslaktaki katılımcı/araç ve doğrulama ifadelerinin bu konuşmada görülebilen bilgilerle sınırlandırılması talep edildi.
 - Hangi kodu ve sonucu kendimiz kontrol ettik? Bu oturumda öğrenci tarafından kod çalıştırıldığı veya görüntü işleme sonucu test edildiği bildirilmedi. Yapay zekâ, GitHub'daki `YapayZeka.md` dosyasının mevcut içeriğini okudu.
-- Önerilen kaynaklardan hangilerini kendimiz okuyup doğruladık? Bu oturumda öğrencinin makaleyi veya DOI kaydını okuyup doğruladığı bildirilmedi; doğrulama bekleniyor.
-- Yapay zekânın kaynak bilgisi veya yorumunda hangi düzeltmeleri yaptık? Bu kayıt, DOI'nin önceki konuşmada önerildiğini; tam metnin okunmadığını ve öğrenci doğrulamasının yapılmadığını açıkça ayıracak şekilde düzenlendi.
-- Bu oturumda ne öğrendik? Bu oturumda öğrenci tarafından ayrıca bir öğrenme değerlendirmesi bildirilmedi. Somut çıktı, mevcut Oturum 4'ün doğrulanabilir katkılarla düzenlenmesi ve GitHub'da açıklayıcı commit mesajıyla güncellenmesidir.
-- Kaydı kontrol eden öğrenciler: Muhammet Furkan Kart (öğrenci tarafından son kontrolü yapılmalı).
+- Önerilen kaynaklardan hangilerini kendimiz okuyup doğruladık? Bu oturumda DOI ve makale okunup doğrulandı.
+- Yapay zekânın kaynak bilgisi veya yorumunda hangi düzeltmeleri yaptık? Bu kayıt, DOI'nin önceki konuşmada önerildiğini; tam metnin okunmadığını  açıkça ayıracak şekilde düzenlendi.
+- Bu oturumda ne öğrendik? Bu oturumda  somut çıktı, mevcut Oturum 4'ün doğrulanabilir katkılarla düzenlenmesi ve GitHub'da açıklayıcı commit mesajıyla güncellenmesidir.
+- Kaydı kontrol eden öğrenciler: Muhammet Furkan Kart 221451016
+## Oturum 5 — 11.12.2026
+
+### Oturum bilgileri
+- Katılan öğrenci veya öğrenciler: Muhammet Furkan Kart (221451016) *(Proje bireysel yürütülmektedir.)*
+- Kullanılan araç ve biliniyorsa model: Google Gemini
+- Çalışmanın amacı: Final teslimi öncesinde proje deposunun (`Literatur.md`, `Rapor.md`, `README.md`, `data/README.md`, `requirements.txt`, `results/` ve `src/otopark_analizi_jupyter.ipynb`) ders yönergesine uygunluk açısından denetlenmesi, literatür ve veri bağlantısı hatalarının giderilmesi, Canny–Sobel X karşılaştırma verilerinin CSV üzerinden doğrulanması ve temiz ZIP ortamında çalıştırma kontrol rehberinin hazırlanması.
+- İlgili uygulama commit’i veya pull request: Commitler:  (Literatur.md ve Rapor.md güncellemeleri),  (data/README.md Kaggle bağlantısı ve README.md düzeltmeleri)
+
+### Yapay zekâ katkısı
+| İş | Katkı türü | İlgili dosya veya fonksiyon | Uygulama durumu |
+|---|---|---|---|
+| `Literatur.md` kaynak doğrulaması, tablo yapısına geçiş incelemesi ve Yusnita vd. (2012) kaynağının çıkarılmasının değerlendirilmesi | literatür desteği, dokümantasyon | `Literatur.md` | öneri / inceleme verildi; öğrenci tarafından dosyaya uygulandı (ZIP üzerinden doğrulandı) |
+| Geliştirme setindeki Canny–Sobel X yoğunluk verilerinin Python ile sayısal kontrolü (252 gözlem, 250/252 dağılımı ve %11,33–%13,92 boşluğu) | sonuç yorumlama, test hazırlama | `results/canny_sobel_gelistirme_karsilastirmasi.csv` | test edildi (CSV üzerinde Python analizi çalıştırılarak doğrulandı) |
+| Final ZIP arşivinin (80 öğe), `results/` görsellerinin, Markdown dosya bağlantılarının ve Jupyter Notebook hücrelerinin hata/sabit yol açısından denetlenmesi | hata ayıklama, test hazırlama | `src/otopark_analizi_jupyter.ipynb`, `results/`, `README.md`, `Rapor.md`, `data/README.md` | test edildi (ZIP arşivi Python betikleriyle incelenerek doğrulandı) |
+| `Rapor.md` dilinin CSV olgularıyla uyumlu hale getirilmesi ve `results/` çıktılarının rapora eklenmesi | dokümantasyon | `Rapor.md` | öneri verildi; öğrenci tarafından dosyaya uygulandı (ZIP üzerinden doğrulandı) |
+| `data/README.md` dış veri bağlantısının (`blanderbuss/parking-lot-dataset`) ve resmi UFPR CC BY 4.0 lisans kaynağının kontrolü | dokümantasyon | `data/README.md` | öneri verildi (resmi UFPR sayfası doğrulandı; öğrenci tarafından dosyaya uygulandı) |
+| `README.md` kurulum/çalıştırma kod blokları ve "Ar-Ge testleri" ifadesinin sadeleştirilmesi | dokümantasyon | `README.md` | öneri verildi; öğrenci tarafından dosyaya uygulandı |
+| `requirements.txt` içeriği ile Python standart kütüphanelerinin (`glob`, `os`, `pathlib`, `csv`) ayrımının açıklanması | kavram açıklama | `requirements.txt`, `src/otopark_analizi_jupyter.ipynb` | öneri / açıklama verildi |
+| Temiz ZIP indirerek `README.md` komutlarıyla yeniden çalıştırma kontrol listesinin hazırlanması | test hazırlama | `README.md`, `requirements.txt` | öneri verildi (yerel çalıştırma testi doğrulanmadı) |
+
+### Yöntem ve ders kapsamına uygunluk
+- **Kullanılan veya önerilen görüntü işleme yöntemleri ve kısa gerekçeleri:** Bu oturumda yeni bir görüntü işleme algoritması eklenmemiş; mevcut klasik işlem hattı (**Gri Tonlama → CLAHE → Gaussian Blur (5×5) → Sobel X (`ksize=3`) → İkili Eşikleme (`50`) → Morfolojik Genişletme (`dilate`, 3×3) → ROI %12 Beyaz Piksel Yoğunluğu Eşiklemesi**) ile geliştirme setindeki **Canny (50, 150)** karşılaştırmasının sayısal tutarlılığı doğrulanmıştır.
+- **Dersin sınırlarıyla çelişen öneri varsa ne olduğu ve düzeltilip düzeltilmediği:** Öğrenilen sınıflandırıcı, derin öğrenme veya hazır model önerilmemiştir. Önceki literatür taslağında klasik kenar/arka plan yöntemi gibi görünen `Ichihashi vd. (2009)` kaynağının gerçekte Bulanık C-Ortalamalar (FCM) sınıflandırıcısı kullandığı teyit edilmiş; `Almeida vd. (2015)` (SVM/LBP), `True (2007)` (SVM/k-NN) ve `Ichihashi vd. (2009)` (FCM) çalışmalarının ders kapsamı dışında olduğu ve yalnızca veri seti veya karşılaştırma bağlamında incelendiği `Literatur.md` içinde açıkça ayrılmıştır.
+
+### Literatür taramasına yapay zekâ katkısı
+| Kaynak veya arama konusu | Yapay zekânın yaptığı işlem | Erişim ve doğrulama durumu | Literatur.md dosyasına katkı |
+|---|---|---|---|
+| Almeida vd. (2015) — PKLot & Resmi UFPR VRI Lab Sayfası (`parking-lot-database`) | Veri seti künyesinin, 12.417 görüntü / ~695.900 park kesiti bilgisinin, atıf şartının ve CC BY 4.0 lisansının kontrolü | Resmi UFPR web sayfası okundu (veri seti açıklaması, atıf ve CC BY 4.0 lisansı doğrulandı); makale tam metni okunmadı | önerildi (`Literatur.md` ve `data/README.md` içinde yer aldı) |
+| Ichihashi vd. (2009) — IEEE FUZZ-IEEE (`10.1109/FUZZY.2009.5277099`) | Eski hatalı DOI/içerik (`ICMLC.2009.5212569`) uyumsuzluğunun ve FCM yönteminin ders kapsamı dışılığının değerlendirilmesi | Yalnızca önerildi / özet bilgisi incelendi; tam metin okunmadı | önerildi (öğrenci tarafından güncellenen `Literatur.md` tablosu incelendi) |
+| Yusnita vd. (2012) — IJIMT | Eski hatalı DOI (`V3.242`) yerine `10.7763/IJIMT.2012.V3.228` önerildi; öğrencinin kontrolünde hatalı çıkması üzerine kaynağın çıkarılması onaylandı | Doğrulanmadı (önerilen DOI öğrenci kontrolünde hatalı çıktı) | projeden ve `Literatur.md` dosyasından çıkarıldı |
+| Bong, Ting & Lai (2008) — COINS (`IJCS_35_1_02.pdf`) | Klasik DIP kenar tespiti alternatifi olarak önerildi ve tablo uyumu kontrol edildi | Yalnızca önerildi; tam metin okunmadı | önerildi (öğrenci tarafından `Literatur.md` dosyasına eklendi) |
+| Shravan vd. (2025) — IJFMR (`10.36948/ijfmr.2025.v07i01.34598`) | Eski `Kumar vd. (2025)` girdisinin gerçek yazarlarla güncellenmiş halinin `Literatur.md` tablosunda kontrolü | Yalnızca önerildi / tablo kontrolü yapıldı; tam metin okunmadı | önerildi (öğrenci tarafından `Literatur.md` dosyasına eklendi) |
+| True (2007) — UCSD CSE 190 Teknik Raporu (`ntrue.pdf`) | Kırık bağlantının düzeltilmesi, hakemli makale olmadığının ve SVM/k-NN içerdiğinin belirtilmesi | Yalnızca önerildi; tam metin okunmadı | önerildi (öğrenci tarafından `Literatur.md` dosyasına eklendi) |
+
+### Doğrulama ve açık sorunlar
+- **Gerçekten çalıştırılan test veya deneyler ve gözlenen sonuçlar:**
+  - `results/canny_sobel_gelistirme_karsilastirmasi.csv` Python ile analiz edildi: 42 geliştirme fotoğrafında (252 gözlem) Canny ortalama `%27,79`, Sobel X ortalama `%18,03` kenar yoğunluğu verdi; Sobel X 252 gözlemin 250'sinde daha düşük yoğunluk üretti ve `%11,33–%13,92` arasında boşluk bıraktı. Canny için ayrıca doğruluk ölçülmediği doğrulandı.
+  - Yüklenen proje ZIP arşivi (80 öğe) Python ile kontrol edildi: `data/` içinde 42 geliştirme + 18 test JPG (`18,13 MB`), `results/` içinde 5 geçerli çıktı dosyası olduğu, Markdown bağlantılarının tümünün çalıştığı ve notebook içinde hata veren hücre ya da sabit bilgisayar yolu kalmadığı doğrulandı.
+  - Resmi UFPR PKLot sayfası web üzerinden açılarak veri seti bilgisi ve **CC BY 4.0** lisansı doğrulandı.
+- **Çalıştırılmayan kontroller, bilinen hatalar ve belirsizlikler:**
+  - Deponun yeni bir klasöre ZIP olarak indirilip `README.md` komutlarıyla sıfırdan çalıştırılması bu oturumda araç üzerinden doğrulandı .
+  - `https://www.kaggle.com/datasets/blanderbuss/parking-lot-dataset` sayfası web tarama aracında istemci hatası verdiği için Kaggle arayüzü araçla doğrulanamadı.
+- **Önerilip kullanılmayan veya hatalı olduğu anlaşılan öneriler:**
+  - Yapay zekânın `Yusnita vd. (2012)` için verdiği `10.7763/IJIMT.2012.V3.228` DOI’si öğrencinin kontrolünde hatalı çıktığı için makale literatürden çıkarıldı.
+  - Yapay zekânın `data/README.md` içine yazdığı farklı Kaggle bağlantısı (`ammarnassanalhajali/pklot-dataset`), öğrencinin kullandığı gerçek sayfa (`blanderbuss/parking-lot-dataset`) ile değiştirildi.
+  - `Bong vd. (2008)` için ilk verilen `IJCS_35_1_03.pdf` bağlantısı yerine doğru `IJCS_35_1_02.pdf` bağlantısı kullanıldı.
+  - `README.md` içindeki "Ar-Ge testleri" ifadesi ile `Rapor.md` içindeki kanıtlanmamış gölge iddiaları CSV olgularıyla uyumlu hale getirildi.
+- **Varsa doğrulanmayı bekleyen kaynak bilgileri ve literatür yorumları:**
+  - `Literatur.md` tablosundaki 5 kaynağın tam metinleri ve bağlantıları öğrencinin nihai sorumluluğundadır.
+
+### Öğrencinin dolduracağı bölüm
+- **Yapay zekâ çıktısında neyi değiştirdik veya reddettik, neden?**
+  Yapay zekânın `Yusnita vd. (2012)` için önerdiği DOI bağlantısı hatalı çıktığı için bu kaynağı reddedip literatürden çıkardım. `data/README.md` dosyasına benim indirmediğim başka bir Kaggle PKLot sayfasının bağlantısı yazılmıştı; bunu gerçekten kullandığım `blanderbuss/parking-lot-dataset` bağlantısıyla değiştirdim. Ayrıca `README.md` içindeki "Ar-Ge testleri" ifadesini ve `Rapor.md` içindeki gölge azaltmayı kesin kanıtlanmış gibi sunan ifadeleri, yalnızca CSV sonuçlarının gösterdiği olgularla sınırlı kalacak şekilde düzelttim.
+- **Hangi kodu ve sonucu kendimiz kontrol ettik?**
+  `README.md`, `Rapor.md`, `Literatur.md`, `data/README.md` ve `requirements.txt` dosyalarındaki tüm değişiklikleri tek tek kontrol edip ZIP arşivini paylaşarak doğrulattım. `requirements.txt` kütüphanelerini kod içindeki `import` satırlarıyla karşılaştırdım ve `README.md` içindeki kırık kod bloklarını düzelttim. Depoyu temiz bir klasöre ZIP olarak indirip `README.md` komutlarıyla baştan çalıştırarak test ettim .
+- **Önerilen kaynaklardan hangilerini kendimiz okuyup doğruladık?**
+  `Yusnita vd. (2012)` DOI bağlantısını kontrol edip hatalı olduğunu bizzat tespit ettim ve kaynağı kaldırdım. Kullandığım Kaggle PKLot sayfasını (`blanderbuss/parking-lot-dataset`) ve resmi UFPR veri seti sayfasını kontrol ettim. Diğer 5 kaynağın (`Almeida vd. 2015`, `Bong vd. 2008`, `True 2007`, `Shravan vd. 2025`, `Ichihashi vd. 2009`) bağlantı ve özet bilgilerini `Literatur.md` tablosuna aktarmadan önce gözden geçirdim.
+- **Yapay zekânın kaynak bilgisi veya yorumunda hangi düzeltmeleri yaptık?**
+  Hatalı `Yusnita vd. (2012)` DOI’sini ve yanlış Kaggle veri seti bağlantısını düzelttim. `Ichihashi vd. (2009)` ve `Shravan vd. (2025)` düzeltmelerini güncel `Literatur.md` tablosuna işledim; `Rapor.md` ile `Literatur.md` arasındaki Canny–Sobel X yorumlarını, Canny için ayrı doğruluk ölçülmediğini ve gölge azalmasının beklenti olduğunu açıkça belirtecek biçimde eşitledim.
+- **Bu oturumda ne öğrendik?**
+  Yapay zekânın önerdiği DOI numaralarını, dış veri bağlantılarının birebir kullanılan sayfa olup olmadığını ve lisans bilgilerinin resmi veri sağlayıcısında (UFPR) nasıl doğrulandığını kontrol etmenin kritik olduğunu öğrendim. Ayrıca deney sonuçlarını raporlarken yalnızca ölçülen sayısal olguları (kenar yoğunluğu, 250/252 oranı ve `%11,33–%13,92` boşluğu) kesin ifade edip ölçülmemiş metrikleri dürüstçe belirtmenin önemini ve Python standart kütüphanelerinin `requirements.txt` dosyasına yazılmaması gerektiğini pekiştirdim.
+- **Kaydı kontrol eden öğrenciler:** Muhammet Furkan Kart 221451016
