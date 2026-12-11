@@ -116,3 +116,42 @@ Yapay zeka başlangıçta PCB hata tespiti projesini (Proje 04) önerdi ancak be
 - Hangi kodu ve sonucu kendimiz kontrol ettik? : Geliştirme veri setindeki 42 fotoğrafı Jupyter Lab üzerinde tek tek görselleştirerek inceledik. Özellikle gölgede kalan 5. fotoğrafın ve manevra yapan araçların sonuçlarını doğrudan gözümüzle kontrol edip hatalı piksellerin yüzdelik dilimlerini doğruladık.
 - Bu oturumda ne öğrendik? Dış mekan görüntü işleme projelerinde aydınlatma değişimleri ve sert bina gölgelerinin klasik algoritmaları nasıl yanıltabileceğini ve bu sorunu çözmek için CLAHE ile kontrast eşitleme ve yönlü Sobel filtrelerinin nasıl birlikte kullanılması gerektiğini öğrendik. Ayrıca sabit koordinat (ROI) tabanlı sistemlerin manevra anlarındaki kısıtlamalarını analiz ettik.
 - Kaydı kontrol eden öğrenciler:Muhammet Furkan Kart 221451016
+
+## Oturum 4 — 11.12.2026
+
+### Oturum bilgileri
+- Katılan öğrenci veya öğrenciler: Öğrenci tarafından doldurulacak.
+- Kullanılan araç ve biliniyorsa model: ChatGPT; model GPT-6.
+- Çalışmanın amacı: Bu oturumdaki yapay zekâ katkılarını mevcut `YapayZeka.md` kayıtlarını koruyarak belgelemek ve Yusnita, Norbaya ve Basharuddin'in 2012 tarihli otopark tespiti makalesi için DOI bilgisini araştırmak.
+- İlgili uygulama commit’i veya pull request: Öğrenci tarafından doldurulacak.
+
+### Yapay zekâ katkısı
+| İş | Katkı türü | İlgili dosya veya fonksiyon | Uygulama durumu |
+|---|---|---|---|
+| Mevcut oturum kayıtlarının okunması ve yeni kayıt numarasının belirlenmesi | dokümantasyon | `YapayZeka.md` | okundu; önceki kayıtlar korunarak bu kayıt eklendi |
+| Bu oturumdaki yapay zekâ katkısının kapsamını ve doğrulama durumunu yazıya dökme | dokümantasyon | `YapayZeka.md` | dosyaya uygulandı |
+| “Intelligent Parking Space Detection System Based on Image Processing” başlıklı çalışma için DOI bilgisini araştırma ve sunma | literatür desteği | Yusnita, Norbaya ve Basharuddin (2012) kaynakça kaydı | bibliyografik bilgi sunuldu; tam metin okunduğu iddia edilmiyor |
+
+### Yöntem ve ders kapsamına uygunluk
+- Bu oturumda görüntüden bilgi çıkaran bir algoritma veya kod önerilmedi, üretilmedi ya da değiştirilmedi. Dolayısıyla bu oturumda yeni bir görüntü işleme yöntemi uygulanmadı.
+- Oturumun konusu dokümantasyon ve kaynakça bilgisiydi. Derin öğrenme, hazır eğitilmiş model, OCR, görüntü anlama servisi, SVM veya k-NN tabanlı bir görüntü analizi önerisi yapılmadı.
+- Görüntü işleme algoritmasının ders kapsamına uygunluğuna ilişkin yeni bir deney veya kod incelemesi gerçekleştirilmedi.
+
+### Literatür taramasına yapay zekâ katkısı
+| Kaynak veya arama konusu | Yapay zekânın yaptığı işlem | Erişim ve doğrulama durumu | Literatur.md dosyasına katkı |
+|---|---|---|---|
+| Yusnita, R., Norbaya, F. ve Basharuddin, N. (2012), “Intelligent Parking Space Detection System Based on Image Processing” | Makalenin DOI bilgisini bulmaya yönelik web araması yapıldı; DOI bağlantısı kullanıcıya sunuldu: https://doi.org/10.7763/IJIMT.2012.V3.228 | Bibliyografik kayıt/DOI bilgisi araştırıldı; bu oturumda makalenin tam metni okunmadı. DOI ve künyenin nihai doğrulaması öğrenci tarafından yapılmalı. | Bu oturumda dosyaya ekleme yapılmadı; yalnızca kaynakça bilgisi sunuldu. |
+
+### Doğrulama ve açık sorunlar
+- Bu oturumda GitHub deposunun `main` dalındaki mevcut `YapayZeka.md` dosyası okundu. Dosyada Oturum 1, Oturum 2 ve Oturum 3 kayıtları bulundu; bu kayıtların metni değiştirilmeden sonuna Oturum 4 eklendi.
+- Bu oturumda proje kodu çalıştırılmadı; görüntü işleme testi veya deney yapılmadı. Bu nedenle kod/test başarısı hakkında yapay zekâ tarafından doğrulanmış bir sonuç yoktur.
+- DOI bilgisi önceki kaynak araması sonucunda sunulmuştur; makalenin tam metninin okunması, DOI kaydının ve tüm bibliyografik ayrıntıların öğrenci tarafından ayrıca doğrulanması gerekir.
+- `Literatur.md` bu raporlama işlemi kapsamında değiştirilmedi.
+
+### Öğrencinin dolduracağı bölüm
+- Yapay zekâ çıktısında neyi değiştirdik veya reddettik, neden?
+- Hangi kodu ve sonucu kendimiz kontrol ettik?
+- Önerilen kaynaklardan hangilerini kendimiz okuyup doğruladık?
+- Yapay zekânın kaynak bilgisi veya yorumunda hangi düzeltmeleri yaptık?
+- Bu oturumda ne öğrendik?
+- Kaydı kontrol eden öğrenciler:
