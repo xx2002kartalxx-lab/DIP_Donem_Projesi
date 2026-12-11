@@ -123,7 +123,7 @@ Yapay zeka başlangıçta PCB hata tespiti projesini (Proje 04) önerdi ancak be
 - Katılan öğrenci veya öğrenciler: Muhammet Furkan Kart (mevcut dosyadaki önceki kayıtlarla tutarlı; bu oturumdaki katılım öğrenci beyanına dayalıdır).
 - Kullanılan araç ve biliniyorsa model: ChatGPT (GPT-6).
 - Çalışmanın amacı: Bu konuşmada yapılan yapay zekâ katkılarını tek bir Oturum 4 kaydında toplamak; mevcut kayıtları korumak, DOI bilgisini doğrulamak ve katkı/uygulama/test durumlarını birbirinden ayırmak.
-- İlgili uygulama commit’i veya pull request: Önceki Oturum 4 kaydı: `1efc54c673c3eeb231290bfd47b39894ac76e077`. Bu güncellemenin commit’i GitHub geçmişinde ayrıca yer alır.
+- İlgili uygulama commit’i veya pull request: `5cad4ef2a1239162b979d00c77e7843710945f24`
 
 ### Yapay zekâ katkısı
 | İş | Katkı türü | İlgili dosya veya fonksiyon | Uygulama durumu |
