@@ -120,38 +120,39 @@ Yapay zeka başlangıçta PCB hata tespiti projesini (Proje 04) önerdi ancak be
 ## Oturum 4 — 11.12.2026
 
 ### Oturum bilgileri
-- Katılan öğrenci veya öğrenciler: Öğrenci tarafından doldurulacak.
-- Kullanılan araç ve biliniyorsa model: ChatGPT; model GPT-6.
-- Çalışmanın amacı: Bu oturumdaki yapay zekâ katkılarını mevcut `YapayZeka.md` kayıtlarını koruyarak belgelemek ve Yusnita, Norbaya ve Basharuddin'in 2012 tarihli otopark tespiti makalesi için DOI bilgisini araştırmak.
-- İlgili uygulama commit’i veya pull request: Öğrenci tarafından doldurulacak.
+- Katılan öğrenci veya öğrenciler: Muhammet Furkan Kart (mevcut dosyadaki önceki kayıtlarla tutarlı; bu oturumdaki katılım öğrenci beyanına dayalıdır).
+- Kullanılan araç ve biliniyorsa model: ChatGPT (GPT-6).
+- Çalışmanın amacı: Bu konuşmada yapılan yapay zekâ katkılarını tek bir Oturum 4 kaydında toplamak; mevcut kayıtları korumak, DOI bilgisini doğrulamak ve katkı/uygulama/test durumlarını birbirinden ayırmak.
+- İlgili uygulama commit’i veya pull request: Önceki Oturum 4 kaydı: `1efc54c673c3eeb231290bfd47b39894ac76e077`. Bu güncellemenin commit’i GitHub geçmişinde ayrıca yer alır.
 
 ### Yapay zekâ katkısı
 | İş | Katkı türü | İlgili dosya veya fonksiyon | Uygulama durumu |
 |---|---|---|---|
-| Mevcut oturum kayıtlarının okunması ve yeni kayıt numarasının belirlenmesi | dokümantasyon | `YapayZeka.md` | okundu; önceki kayıtlar korunarak bu kayıt eklendi |
-| Bu oturumdaki yapay zekâ katkısının kapsamını ve doğrulama durumunu yazıya dökme | dokümantasyon | `YapayZeka.md` | dosyaya uygulandı |
-| “Intelligent Parking Space Detection System Based on Image Processing” başlıklı çalışma için DOI bilgisini araştırma ve sunma | literatür desteği | Yusnita, Norbaya ve Basharuddin (2012) kaynakça kaydı | bibliyografik bilgi sunuldu; tam metin okunduğu iddia edilmiyor |
+| Depodaki `YapayZeka.md` dosyasını okuyup mevcut Oturum 4 kaydını tespit etme | dokümantasyon | `YapayZeka.md` | dosya okundu; Oturum 1–3 korunarak mevcut Oturum 4 güncellendi |
+| Oturum kaydını istenen başlık, tablolar ve doğrulama ayrımlarıyla düzenleme | dokümantasyon | `YapayZeka.md` | dosyaya uygulandı |
+| Yusnita, Norbaya ve Basharuddin (2012) makalesinin DOI ve yayın künyesini kontrol etme | literatür desteği | DOI ve kaynakça kaydı | resmi dergi sayfası ve makale PDF'si arama sonuçlarında incelendi; tam metnin tamamı okunmadı |
+| Öğrenci bölümünü konuşmada doğrulanabilen bilgilerle doldurma | dokümantasyon | `YapayZeka.md` | dosyaya uygulandı; kişisel öğrenme beyanı olarak doğrulanamayan hususlar açıkça sınırlandı |
 
 ### Yöntem ve ders kapsamına uygunluk
-- Bu oturumda görüntüden bilgi çıkaran bir algoritma veya kod önerilmedi, üretilmedi ya da değiştirilmedi. Dolayısıyla bu oturumda yeni bir görüntü işleme yöntemi uygulanmadı.
-- Oturumun konusu dokümantasyon ve kaynakça bilgisiydi. Derin öğrenme, hazır eğitilmiş model, OCR, görüntü anlama servisi, SVM veya k-NN tabanlı bir görüntü analizi önerisi yapılmadı.
-- Görüntü işleme algoritmasının ders kapsamına uygunluğuna ilişkin yeni bir deney veya kod incelemesi gerçekleştirilmedi.
+- Bu oturumda görüntüden bilgi çıkaran kod veya algoritma geliştirilmedi; klasik görüntü işleme yöntemleri uygulanmadı ya da test edilmedi.
+- Oturumun teknik olmayan kapsamı, proje katkılarının raporlanması ve akademik kaynak künyesinin doğrulanmasıydı. Derin öğrenme, hazır eğitilmiş model, OCR, görüntü anlama servisi, SVM veya k-NN önerilmedi.
+- DOI araştırması literatür desteğidir; makalenin yöntemini projede uygulama veya ders kapsamına uygunluğunu deneysel olarak doğrulama anlamına gelmez.
 
 ### Literatür taramasına yapay zekâ katkısı
 | Kaynak veya arama konusu | Yapay zekânın yaptığı işlem | Erişim ve doğrulama durumu | Literatur.md dosyasına katkı |
 |---|---|---|---|
-| Yusnita, R., Norbaya, F. ve Basharuddin, N. (2012), “Intelligent Parking Space Detection System Based on Image Processing” | Makalenin DOI bilgisini bulmaya yönelik web araması yapıldı; DOI bağlantısı kullanıcıya sunuldu: https://doi.org/10.7763/IJIMT.2012.V3.228 | Bibliyografik kayıt/DOI bilgisi araştırıldı; bu oturumda makalenin tam metni okunmadı. DOI ve künyenin nihai doğrulaması öğrenci tarafından yapılmalı. | Bu oturumda dosyaya ekleme yapılmadı; yalnızca kaynakça bilgisi sunuldu. |
+| Yusnita, R., Norbaya, F. ve Basharuddin, N. (2012), “Intelligent Parking Space Detection System Based on Image Processing” | Makale adı, yazarlar, dergi, cilt/sayı, sayfalar ve DOI için arama yapıldı. | Derginin resmi makale sayfası ile PDF arama sonucu incelendi; DOI `10.7763/IJIMT.2012.V3.228` ve 3(3), 232–235 künyesi doğrulandı. PDF'nin tamamı baştan sona okunmadı. | Bu oturumda `Literatur.md` dosyasına ekleme yapılmadı; kaynakça bilgisi önerildi. |
 
 ### Doğrulama ve açık sorunlar
-- Bu oturumda GitHub deposunun `main` dalındaki mevcut `YapayZeka.md` dosyası okundu. Dosyada Oturum 1, Oturum 2 ve Oturum 3 kayıtları bulundu; bu kayıtların metni değiştirilmeden sonuna Oturum 4 eklendi.
-- Bu oturumda proje kodu çalıştırılmadı; görüntü işleme testi veya deney yapılmadı. Bu nedenle kod/test başarısı hakkında yapay zekâ tarafından doğrulanmış bir sonuç yoktur.
-- DOI bilgisi önceki kaynak araması sonucunda sunulmuştur; makalenin tam metninin okunması, DOI kaydının ve tüm bibliyografik ayrıntıların öğrenci tarafından ayrıca doğrulanması gerekir.
-- `Literatur.md` bu raporlama işlemi kapsamında değiştirilmedi.
+- GitHub'ın `main` dalındaki `YapayZeka.md` dosyası okundu. Mevcut Oturum 4 kaydı ikinci kez eklenmedi; aynı bölüm güncellendi ve önceki kayıtlar korunacak şekilde dosyanın geri kalanı bırakıldı.
+- Resmî dergi sayfası DOI'yi `10.7763/IJIMT.2012.V3.228` olarak veriyor. Makale PDF'si arama sonucunda erişilebilir durumdaydı; bu kayıt tam metnin bütünüyle okunduğunu iddia etmez.
+- Bu oturumda proje kodu çalıştırılmadı; görüntü işleme testi veya deney yapılmadı. Kod doğrulaması ve performans sonucu yoktur.
+- `Literatur.md` değiştirilmedi. Kaynağın literatür dosyasına eklenip eklenmeyeceğine ve tam metin incelemesine öğrenciler karar vermelidir.
 
 ### Öğrencinin dolduracağı bölüm
-- Yapay zekâ çıktısında neyi değiştirdik veya reddettik, neden?
-- Hangi kodu ve sonucu kendimiz kontrol ettik?
-- Önerilen kaynaklardan hangilerini kendimiz okuyup doğruladık?
-- Yapay zekânın kaynak bilgisi veya yorumunda hangi düzeltmeleri yaptık?
-- Bu oturumda ne öğrendik?
-- Kaydı kontrol eden öğrenciler:
+- Yapay zekâ çıktısında neyi değiştirdik veya reddettik, neden? Bu kayıt, mevcut Oturum 4'ün yinelenmesi yerine aynı oturumun güncellenmesi isteğine göre düzenlendi. Doğrulanmayan kişisel beyanlar kesin bilgi olarak yazılmadı.
+- Hangi kodu ve sonucu kendimiz kontrol ettik? Bu oturumda proje kodu çalıştırılmadı ve görüntü işleme sonucu kontrol edilmedi. GitHub'daki `YapayZeka.md` içeriği ve DOI/künye bilgisi kontrol edildi.
+- Önerilen kaynaklardan hangilerini kendimiz okuyup doğruladık? Öğrencinin bu oturumda makalenin tam metnini okuyup okumadığı konuşmada belirtilmedi; öğrenci tarafından doldurulmalı.
+- Yapay zekânın kaynak bilgisi veya yorumunda hangi düzeltmeleri yaptık? Konuşmada kaynak bilgisine ilişkin öğrenci tarafından bildirilen bir düzeltme yoktur.
+- Bu oturumda ne öğrendik? Öğrencinin kişisel öğrenme değerlendirmesi konuşmada belirtilmedi; öğrenci tarafından tamamlanmalı.
+- Kaydı kontrol eden öğrenciler: Öğrenci tarafından doldurulacak.
